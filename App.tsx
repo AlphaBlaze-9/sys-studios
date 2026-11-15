@@ -26,7 +26,7 @@ const App: React.FC = () => {
       case 'process':
         return <Process />;
       case 'work':
-        return <Portfolio />;
+        return <Portfolio onNavigate={navigateTo} />;
       case 'about':
         return <About />;
       case 'contact':

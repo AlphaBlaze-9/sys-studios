@@ -41,6 +41,19 @@ export const Hero: React.FC<HeroProps> = ({ onNavigate }) => {
             View Our Work
           </button>
         </div>
+
+        {/* Stats */}
+        <div className="mt-16 flex flex-col sm:flex-row items-center justify-center gap-6 sm:gap-0 animate-slide-up" style={{ animationDelay: '0.3s' }}>
+          <div className="px-10 text-center">
+            <div className="text-4xl md:text-5xl font-bold text-white tracking-tight">25+</div>
+            <div className="mt-2 text-sm uppercase tracking-widest text-slate-400">Websites Built</div>
+          </div>
+          <div className="hidden sm:block w-px h-14 bg-white/10"></div>
+          <div className="px-10 text-center">
+            <div className="text-4xl md:text-5xl font-bold text-white tracking-tight">1,000+</div>
+            <div className="mt-2 text-sm uppercase tracking-widest text-slate-400">Users Reached</div>
+          </div>
+        </div>
       </div>
       
       {/* Scroll Indicator */}

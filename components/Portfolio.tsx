@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
-import { LayoutIcon, SmartphoneIcon } from './Icons';
+import { LayoutIcon, SmartphoneIcon, ArrowRightIcon } from './Icons';
+import { Page } from '../types';
 
 
 import HomePageSS from '../assets/HomePageSS.png';
@@ -15,7 +16,12 @@ import Area8Home from '../assets/Area8Home.png';
 type Tab = 'websites' | 'apps';
 
 
-export const Portfolio: React.FC = () => {
+interface PortfolioProps {
+  onNavigate?: (page: Page) => void;
+}
+
+
+export const Portfolio: React.FC<PortfolioProps> = ({ onNavigate }) => {
   const [activeTab, setActiveTab] = useState<Tab>('websites');
 
 
@@ -31,7 +37,7 @@ export const Portfolio: React.FC = () => {
           <div>
             <h2 className="text-5xl md:text-6xl font-bold text-white tracking-tight">Selected Work</h2>
             <p className="mt-6 text-slate-400 text-xl max-w-2xl font-light">
-              A showcase of digital excellence and engineering precision.
+              A handpicked selection of our best work. With 25+ websites built and 1,000+ users reached, this is just a glimpse of what we do.
             </p>
           </div>
         </div>
@@ -367,6 +373,22 @@ export const Portfolio: React.FC = () => {
           )}
 
 
+        </div>
+
+
+        {/* More Work CTA */}
+        <div className="mt-20 rounded-[2rem] border border-white/10 bg-slate-900/50 backdrop-blur-xl p-10 md:p-14 text-center relative overflow-hidden animate-slide-up">
+          <div className="absolute -top-1/2 left-1/2 -translate-x-1/2 w-[600px] h-[600px] bg-brand-500/10 rounded-full blur-[100px] pointer-events-none"></div>
+          <div className="relative z-10">
+            <h3 className="text-3xl md:text-4xl font-bold text-white tracking-tight">This is our best work.</h3>
+            <p className="mt-4 text-slate-400 text-lg max-w-2xl mx-auto font-light leading-relaxed">
+              Want to see more of our projects and websites? Contact us directly and we'll share more examples of what we've built.
+            </p>
+            <button onClick={() => onNavigate?.('contact')} className="btn-uiverse mt-8 px-10 py-4 rounded-full inline-flex items-center gap-3 text-lg group">
+              <span className="relative z-10">Contact Us</span>
+              <ArrowRightIcon className="w-5 h-5 group-hover:translate-x-1 transition-transform relative z-10" />
+            </button>
+          </div>
         </div>
       </div>
     </section>
