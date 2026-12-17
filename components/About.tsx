@@ -20,10 +20,10 @@ export const About: React.FC = () => {
                         <span className="text-sm font-medium text-slate-300">The Team</span>
                     </div>
                     <h2 className="text-5xl md:text-7xl font-bold text-white tracking-tight mb-8">
-                        Built by <span className="text-transparent bg-clip-text bg-gradient-to-r from-brand-400 to-accent-400">Visionaries.</span>
+                        Built for <span className="text-transparent bg-clip-text bg-gradient-to-r from-brand-400 to-accent-400">everyone.</span>
                     </h2>
                     <p className="mt-4 text-xl text-slate-400 max-w-3xl mx-auto font-light leading-relaxed">
-                        SYS Studios was founded on a simple premise: Digital excellence is not an option, it's a requirement. We are a collective of engineers, designers, and strategists obsessed with perfection.
+                        SYS Studios builds accessibility-first websites for nonprofits. We started by making sites for causes we cared about and kept seeing the same problem: the people a nonprofit serves are often the ones its website shuts out. So we made accessibility the center of everything we build.
                     </p>
                 </div>
 
@@ -39,7 +39,7 @@ export const About: React.FC = () => {
                             </div>
                             <h3 className="text-2xl font-bold text-white mb-4">Our Mission</h3>
                             <p className="text-slate-400 leading-relaxed">
-                                To empower businesses with digital tools that aren't just functional, but transformative. We don't just write code; we architect the future of your brand.
+                                To make sure every nonprofit's website works for every person it's meant to serve, whether they use a screen reader, navigate by keyboard, need larger text, or are on an older phone with a slow connection.
                             </p>
                         </div>
                     </div>
@@ -53,7 +53,7 @@ export const About: React.FC = () => {
                             </div>
                             <h3 className="text-2xl font-bold text-white mb-4">Our Philosophy</h3>
                             <p className="text-slate-400 leading-relaxed">
-                                Innovation meets precision. We believe in the power of minimalism, clean architecture, and user-centric design to solve complex problems elegantly.
+                                Accessibility isn't a checklist we run at the end. We design for real people from the start, test with the tools they actually use, and explain what we did in plain language so your team can keep it accessible.
                             </p>
                         </div>
                     </div>

@@ -4,23 +4,23 @@ import { SearchIcon, PenIcon, CodeIcon, RocketIcon } from './Icons';
 const steps = [
   {
     icon: <SearchIcon className="w-6 h-6 text-brand-400" />,
-    title: "Discovery",
-    description: "We dive deep into your goals, audience, and market to craft a strategic roadmap for success."
+    title: "Discover & Audit",
+    description: "We learn your mission and who you serve, then audit any existing site to find the barriers keeping people out."
   },
   {
     icon: <PenIcon className="w-6 h-6 text-accent-400" />,
-    title: "Design",
-    description: "Our designers create stunning, intuitive interfaces that align perfectly with your brand identity."
+    title: "Inclusive Design",
+    description: "Clear layouts, readable type, strong color contrast, and plain language, all checked against WCAG 2.2 AA before any code is written."
   },
   {
     icon: <CodeIcon className="w-6 h-6 text-sky-400" />,
-    title: "Development",
-    description: "We engineer robust, scalable solutions using cutting-edge technologies and clean code practices."
+    title: "Accessible Build",
+    description: "Semantic HTML, full keyboard navigation, descriptive alt text, and labeled forms, so donating or signing up works for everyone."
   },
   {
     icon: <RocketIcon className="w-6 h-6 text-indigo-400" />,
-    title: "Launch",
-    description: "Rigorous testing and seamless deployment ensure your product hits the market flawlessly."
+    title: "Test & Launch",
+    description: "Automated checks plus hands-on testing with screen readers and keyboard-only navigation. We launch only when it passes."
   }
 ];
 
@@ -35,7 +35,7 @@ export const Process: React.FC = () => {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         <div className="text-center mb-24 animate-fade-in">
           <h2 className="text-5xl md:text-6xl font-bold text-white tracking-tight">How We Work</h2>
-          <p className="mt-6 text-xl text-slate-400 max-w-2xl mx-auto font-light">A proven process designed for excellence and transparency.</p>
+          <p className="mt-6 text-xl text-slate-400 max-w-2xl mx-auto font-light">Accessibility is built into every step, not bolted on at the end.</p>
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 animate-slide-up">

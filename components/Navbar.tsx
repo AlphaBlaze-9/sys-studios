@@ -62,7 +62,7 @@ export const Navbar: React.FC<NavbarProps> = ({ currentPage, onNavigate }) => {
                 className="group relative px-6 py-2.5 rounded-full overflow-hidden bg-white text-slate-950 font-bold text-sm shadow-[0_0_20px_rgba(255,255,255,0.1)] hover:shadow-[0_0_25px_rgba(255,255,255,0.25)] transition-all"
               >
                 <div className="absolute inset-0 bg-gradient-to-r from-transparent via-slate-200/50 to-transparent translate-x-[-100%] group-hover:translate-x-[100%] transition-transform duration-700"></div>
-                <span className="relative z-10">Start Project</span>
+                <span className="relative z-10">Get Started</span>
               </button>
             </div>
           </div>

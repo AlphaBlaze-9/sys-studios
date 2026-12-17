@@ -28,7 +28,7 @@ export const Contact: React.FC = () => {
             email: formData.email,
             budget: formData.budget,
             message: formData.message,
-            _subject: `New Project Inquiry from ${formData.name}`,
+            _subject: `New Nonprofit Website Inquiry from ${formData.name}`,
             _template: "table",
             _captcha: "false", // Disables the captcha page for smoother AJAX experience
             _honey: "" // Anti-spam field (keep empty)
@@ -59,9 +59,9 @@ export const Contact: React.FC = () => {
             <div className="inline-block px-4 py-1.5 mb-8 text-xs font-bold tracking-widest text-brand-400 uppercase bg-brand-400/5 border border-brand-400/10 rounded-full">
               Get Started
             </div>
-            <h2 className="text-5xl lg:text-7xl font-bold text-white mb-8 tracking-tight">Let's build something <span className="text-transparent bg-clip-text bg-gradient-to-r from-brand-400 to-accent-400">extraordinary.</span></h2>
+            <h2 className="text-5xl lg:text-7xl font-bold text-white mb-8 tracking-tight">Let's build a site <span className="text-transparent bg-clip-text bg-gradient-to-r from-brand-400 to-accent-400">everyone can use.</span></h2>
             <p className="text-slate-400 text-xl mb-12 leading-relaxed font-light">
-              Ready to elevate your digital presence? SYS Studios delivers premium development services tailored to your specific needs.
+              Whether you need a new website or want to know how accessible your current one is, tell us about your organization and we'll take it from there.
             </p>
             
             <div className="space-y-6 mb-12">
@@ -70,8 +70,8 @@ export const Contact: React.FC = () => {
                         <CheckCircleIcon className="w-6 h-6 text-brand-500" />
                     </div>
                     <div>
-                        <h4 className="text-white font-bold text-lg">Premium Quality</h4>
-                        <p className="text-slate-400 mt-1">We don't cut corners. Every pixel is polished, every line of code is optimized.</p>
+                        <h4 className="text-white font-bold text-lg">Accessible by Default</h4>
+                        <p className="text-slate-400 mt-1">Every site is designed and tested against WCAG 2.2 AA, with screen reader and keyboard testing before launch.</p>
                     </div>
                 </div>
                 <div className="flex items-start gap-5 p-6 rounded-2xl bg-slate-900/30 border border-white/5 backdrop-blur-sm card-hover-effect">
@@ -79,8 +79,8 @@ export const Contact: React.FC = () => {
                         <ShieldIcon className="w-6 h-6 text-accent-500" />
                     </div>
                     <div>
-                        <h4 className="text-white font-bold text-lg">Reliable Delivery</h4>
-                        <p className="text-slate-400 mt-1">Transparent timelines and consistent updates throughout the project lifecycle.</p>
+                        <h4 className="text-white font-bold text-lg">Built for Nonprofits</h4>
+                        <p className="text-slate-400 mt-1">Budgets that work for small organizations, clear timelines, and a site your team can update without us.</p>
                     </div>
                 </div>
             </div>
@@ -99,7 +99,7 @@ export const Contact: React.FC = () => {
           </div>
 
           <div className="bg-slate-900/60 p-8 lg:p-12 rounded-[2rem] border border-white/5 shadow-2xl backdrop-blur-xl animate-slide-up">
-            <h3 className="text-3xl font-bold text-white mb-8">Request a Quote</h3>
+            <h3 className="text-3xl font-bold text-white mb-8">Tell Us About Your Organization</h3>
             {status === 'success' ? (
                 <div className="flex flex-col items-center justify-center h-full py-12 text-center animate-fade-in">
                     <div className="w-20 h-20 bg-green-500/10 rounded-full flex items-center justify-center mb-6">
@@ -130,7 +130,7 @@ export const Contact: React.FC = () => {
                         type="email" 
                         required
                         className="input-uiverse w-full rounded-xl px-5 py-4 text-white placeholder:text-slate-600"
-                        placeholder="john@company.com"
+                        placeholder="you@yourorg.org"
                         value={formData.email}
                         onChange={e => setFormData({...formData, email: e.target.value})}
                         disabled={status === 'sending'}
@@ -159,12 +159,12 @@ export const Contact: React.FC = () => {
                 </div>
 
                 <div className="group">
-                    <label className="block text-xs font-bold text-slate-500 uppercase tracking-wider mb-3 group-focus-within:text-brand-400 transition-colors">Project Details</label>
+                    <label className="block text-xs font-bold text-slate-500 uppercase tracking-wider mb-3 group-focus-within:text-brand-400 transition-colors">How Can We Help?</label>
                     <textarea 
                     required
                     rows={4}
                     className="input-uiverse w-full rounded-xl px-5 py-4 text-white resize-none placeholder:text-slate-600"
-                    placeholder="Tell us about your goals, features, and timeline..."
+                    placeholder="Tell us about your mission, who you serve, and whether you need a new site or an accessibility audit of your current one..."
                     value={formData.message}
                     onChange={e => setFormData({...formData, message: e.target.value})}
                     disabled={status === 'sending'}

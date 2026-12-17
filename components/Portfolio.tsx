@@ -37,7 +37,7 @@ export const Portfolio: React.FC<PortfolioProps> = ({ onNavigate }) => {
           <div>
             <h2 className="text-5xl md:text-6xl font-bold text-white tracking-tight">Selected Work</h2>
             <p className="mt-6 text-slate-400 text-xl max-w-2xl font-light">
-              A handpicked selection of our best work. With 25+ websites built and 1,000+ users reached, this is just a glimpse of what we do.
+              Websites for nonprofits and mission-driven organizations fighting hunger, supporting communities, and educating young people. With 25+ sites built and 1,000+ users reached, here are a few highlights.
             </p>
           </div>
         </div>
@@ -380,9 +380,9 @@ export const Portfolio: React.FC<PortfolioProps> = ({ onNavigate }) => {
         <div className="mt-20 rounded-[2rem] border border-white/10 bg-slate-900/50 backdrop-blur-xl p-10 md:p-14 text-center relative overflow-hidden animate-slide-up">
           <div className="absolute -top-1/2 left-1/2 -translate-x-1/2 w-[600px] h-[600px] bg-brand-500/10 rounded-full blur-[100px] pointer-events-none"></div>
           <div className="relative z-10">
-            <h3 className="text-3xl md:text-4xl font-bold text-white tracking-tight">This is our best work.</h3>
+            <h3 className="text-3xl md:text-4xl font-bold text-white tracking-tight">Want to see more?</h3>
             <p className="mt-4 text-slate-400 text-lg max-w-2xl mx-auto font-light leading-relaxed">
-              Want to see more of our projects and websites? Contact us directly and we'll share more examples of what we've built.
+              We've built 25+ websites for nonprofits and community organizations. Get in touch and we'll share more examples, or tell you how your current site holds up on accessibility.
             </p>
             <button onClick={() => onNavigate?.('contact')} className="btn-uiverse mt-8 px-10 py-4 rounded-full inline-flex items-center gap-3 text-lg group">
               <span className="relative z-10">Contact Us</span>
